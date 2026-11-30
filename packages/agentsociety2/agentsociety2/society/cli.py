@@ -54,6 +54,10 @@ AGENT_CONFIG_KEYS: frozenset[str] = frozenset(
         "disabled_skill_ids",
         "default_activated_skill_ids",
         "extra_skill_paths",
+        "num_rounds",
+        "num_agents",
+        "initial_endowment",
+        "public_pool_multiplier",
     }
 )
 

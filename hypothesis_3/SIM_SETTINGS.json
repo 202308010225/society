@@ -1,0 +1,8 @@
+{
+  "agentClasses": [
+    "PublicGoodsAgent"
+  ],
+  "envModules": [
+    "PublicGoodsEnv"
+  ]
+}

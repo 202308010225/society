@@ -596,8 +596,14 @@ def action_check(
                     "max_react_turns",
                     "enable_memory",
                     "enable_todo_list",
+                    "idle_skip_enabled",
                     "disabled_skill_ids",
                     "default_activated_skill_ids",
+                    "extra_skill_paths",
+                    "num_rounds",
+                    "num_agents",
+                    "initial_endowment",
+                    "public_pool_multiplier",
                 }
                 agent_config_dict = {
                     k: kwargs.pop(k) for k in list(kwargs.keys()) if k in config_keys

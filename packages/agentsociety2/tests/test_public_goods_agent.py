@@ -6,6 +6,7 @@ from types import SimpleNamespace
 import pytest
 
 from agentsociety2.contrib.agent.public_goods_agent import PublicGoodsAgent
+from agentsociety2.society import cli
 
 
 def _agent() -> PublicGoodsAgent:
@@ -78,3 +79,34 @@ def test_empty_decisions_fail_after_bounded_retries_without_a_default_contributi
     ):
         asyncio.run(agent._decide_contribution(1, []))
     assert budgets == [2048, 4096, 8192]
+
+
+def test_cli_routes_public_goods_parameters_into_agent_config(monkeypatch) -> None:
+    agent_class = type("PublicGoodsAgent", (), {})
+    monkeypatch.setattr(
+        cli,
+        "get_registered_agent_modules",
+        lambda: [("PublicGoodsAgent", agent_class)],
+    )
+    runner = object.__new__(cli.ExperimentRunner)
+    kwargs = {
+        "id": 1,
+        "name": "Agent A",
+        "num_agents": 4,
+        "num_rounds": 10,
+        "initial_endowment": 20,
+        "public_pool_multiplier": 2.0,
+    }
+
+    specs, agent_type = runner._build_agent_specs(
+        [{"agent_id": 1, "agent_type": "PublicGoodsAgent", "kwargs": kwargs}]
+    )
+
+    assert agent_type == "PublicGoodsAgent"
+    assert specs[0]["config"] == {
+        "num_agents": 4,
+        "num_rounds": 10,
+        "initial_endowment": 20,
+        "public_pool_multiplier": 2.0,
+    }
+    assert specs[0]["profile"] == {"id": 1, "name": "Agent A"}

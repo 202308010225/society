@@ -35,11 +35,14 @@ The CLI's `_build_agent_specs` (`agentsociety2/society/cli.py`) splits each agen
   | `max_react_turns` | max ReAct turns per step |
   | `enable_memory` | enable PersonAgent memory runtime |
   | `enable_todo_list` | enable built-in TODO tools |
-  | `force_template_mode` | force template mode for `ask_env` |
-  | `allow_template_mode` | whether template mode is permitted |
+  | `idle_skip_enabled` | enable idle-step skipping |
   | `disabled_skill_ids` | skill ids hidden from the visible set |
   | `default_activated_skill_ids` | skills activated on first restore |
   | `extra_skill_paths` | extra skill directories (roots of skill subdirs, like `custom/skills`) scanned by `discover_skill_sources` on top of the default `<root>/custom/skills`; relative paths resolve against the workspace root. Use it to load custom skills stored anywhere on disk. |
+  | `num_rounds` | round count for `PublicGoodsAgent` |
+  | `num_agents` | participant count for game agents such as `PublicGoodsAgent` |
+  | `initial_endowment` | per-round initial coins for `PublicGoodsAgent` |
+  | `public_pool_multiplier` | public-pool return multiplier for `PublicGoodsAgent` |
 
 So a typical agent `kwargs` block mixes persona fields and (optionally) the config keys
 above. The split is automatic; you do not nest `profile` / `config` in `init_config.json`.

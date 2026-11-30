@@ -1,0 +1,66 @@
+{
+  "env_modules": [
+    {
+      "module_type": "PublicGoodsEnv",
+      "kwargs": {
+        "num_agents": 4,
+        "initial_endowment": 20,
+        "public_pool_multiplier": 1.6
+      }
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": 1,
+      "agent_type": "PublicGoodsAgent",
+      "kwargs": {
+        "id": 1,
+        "name": "Agent A",
+        "instructions": "Participate in public goods. Submit exactly one valid decision each round using the environment tools.",
+        "num_agents": 4,
+        "num_rounds": 10,
+        "initial_endowment": 20,
+        "public_pool_multiplier": 1.6
+      }
+    },
+    {
+      "agent_id": 2,
+      "agent_type": "PublicGoodsAgent",
+      "kwargs": {
+        "id": 2,
+        "name": "Agent B",
+        "instructions": "Participate in public goods. Submit exactly one valid decision each round using the environment tools.",
+        "num_agents": 4,
+        "num_rounds": 10,
+        "initial_endowment": 20,
+        "public_pool_multiplier": 1.6
+      }
+    },
+    {
+      "agent_id": 3,
+      "agent_type": "PublicGoodsAgent",
+      "kwargs": {
+        "id": 3,
+        "name": "Agent C",
+        "instructions": "Participate in public goods. Submit exactly one valid decision each round using the environment tools.",
+        "num_agents": 4,
+        "num_rounds": 10,
+        "initial_endowment": 20,
+        "public_pool_multiplier": 1.6
+      }
+    },
+    {
+      "agent_id": 4,
+      "agent_type": "PublicGoodsAgent",
+      "kwargs": {
+        "id": 4,
+        "name": "Agent D",
+        "instructions": "Participate in public goods. Submit exactly one valid decision each round using the environment tools.",
+        "num_agents": 4,
+        "num_rounds": 10,
+        "initial_endowment": 20,
+        "public_pool_multiplier": 1.6
+      }
+    }
+  ]
+}
