@@ -230,3 +230,12 @@ docs-reports/
 codeql-databases/
 codeql-results/
 .cache/codeql/
+.claude/*
+.claude/skills/
+.claude/settings.local.json
+.codex/*
+.codex/skills/
+# Python cache files in custom/
+custom/**/__pycache__/
+custom/**/*.pyc
+custom/**/.pytest_cache/
