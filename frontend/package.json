@@ -33,7 +33,7 @@
     "react-plotly.js": "^4.0.0",
     "react-router": "^8.3.0",
     "@deck.gl/core": "^9.4.0",
-    "@deck.gl/react": "^9.4.0",
+    "@deck.gl/react": "^9.4.2",
     "@deck.gl/aggregation-layers": "^9.4.0",
     "@deck.gl/layers": "^9.4.0",
     "@deck.gl/widgets": "^9.4.0"
